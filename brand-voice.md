@@ -1,7 +1,7 @@
 # Brand Voice - GoodToKnowDesign
 # Daniel Matusiak - GTKD Context Core
 **Ostatnia aktualizacja:** 2026-05-09
-**Źródło:** 00_danielvoice.md + 01_brandbible.md + 02_seointel.md + 03_productmap.md + 00b_aiinstructions.md
+**Źródło:** 00_danielvoice + 01_brandbible + 02_seointel + 03_productmap + 00b_aiinstructions + 06_Copy_Swipe_File + GoodToKnowDesign_Workflow_SOP + FULL_Daniel_Matusiak + FULL_CapCut
 
 ---
 
@@ -241,3 +241,148 @@ Każda fraza = artykuł blogowy + film YouTube (zasada synergii Google + YT)
 - [ ] Czy ceny i liczby są zgodne z product map?
 - [ ] Czy CTA prowadzi do właściwego kursu?
 - [ ] Czy to nie jest schemat który robi każdy konkurent?
+
+---
+
+## COPY SWIPE FILE - GOTOWE KOMUNIKATY
+
+### Rdzeń języka GTKD (5 słów-kluczy)
+praktyka / workflow / projekty / AI / portfolio
+
+Dobre copy zaczyna się od EFEKTU, nie od funkcji programu.
+
+### Hasła pozycjonujące (zawsze aktualne)
+- "Naucz się tworzyć projekty, które mają zastosowanie poza kursem."
+- "Mniej teorii, więcej gotowych workflowów."
+- "Od chaosu w narzędziu do powtarzalnego procesu pracy."
+- "AI jako przyspieszenie kreatywności, nie zastępnik myślenia."
+- "Nie uczysz się klikać. Uczysz się dowozić gotowe materiały."
+
+### Bezpieczne wersje claimów
+
+| Mocny claim (NIE używaj) | Bezpieczna wersja (używaj) |
+|--------------------------|---------------------------|
+| "Będziesz zarabiać po kursie" | "Kurs skupia się na umiejętnościach wykorzystywanych w pracy komercyjnej" |
+| "Montaż 3x szybciej" | "Workflow ma pomóc skrócić i uporządkować proces montażu" |
+| "Najlepszy kurs Photoshopa" | "Rozbudowany kurs Photoshopa od podstaw po projekty zaawansowane" |
+| "AI zrobi za Ciebie projekt" | "AI przyspiesza wybrane etapy pracy kreatywnej" |
+| "Nie potrzebujesz grafika" | "Możesz samodzielnie przygotować wiele podstawowych materiałów" |
+| "Gwarantowany efekt viral" | "Kurs pokazuje struktury krótkich form nastawione na retencję" |
+
+### Copy dla CANVY
+
+**Obietnice:**
+- Twórz spójne grafiki, prezentacje i PDF-y bez startowania od pustej kartki.
+- Zbuduj system materiałów wizualnych dla swojej marki.
+- Naucz się Canvy tak, żeby projekt wyglądał celowo, nie przypadkowo.
+- Wykorzystuj AI w Canvie do szybszego tworzenia grafik, wideo i koncepcji.
+
+**Nagłówki:**
+- "Canva dla ludzi, którzy chcą tworzyć materiały, a nie walczyć z edytorem."
+- "Od szablonu do spójnej marki."
+- "Grafiki, PDF-y i prezentacje, które wyglądają jak część jednego systemu."
+- "Naucz się Canvy praktycznie: od posta po e-book."
+
+**Obiekcje:**
+- "Nie mam oka do designu" - akcentuj zasady: typografia, kolory, układ
+- "Canva to tylko szablony" - pokazuj brand, strukturę, AI, własne materiały
+- "Nie mam czasu" - podkreślaj gotowe formaty i workflow
+
+### Copy dla PHOTOSHOPA
+
+**Obietnice:**
+- Zrozum Photoshopa od podstaw i przejdź do projektów, które budują portfolio.
+- Naucz się warstw, masek, retuszu i AI w jednym praktycznym procesie.
+- Pracuj niedestrukcyjnie i świadomie, zamiast zgadywać, co kliknąć.
+- Używaj Generative Fill i Firefly jako części workflowu projektowego.
+
+**Nagłówki:**
+- "Photoshop od zera do projektów, które można pokazać klientowi."
+- "Nie tylko narzędzia. Proces pracy grafika krok po kroku."
+- "Od maski warstwy do komercyjnej kompozycji."
+- "Photoshop + AI bez chaosu i przypadkowych efektów."
+
+**Obiekcje:**
+- "Photoshop jest za trudny" - komunikuj stopniową ścieżkę od podstaw
+- "AI mnie zastąpi" - pokazuj AI jako wsparcie decyzji projektowych
+- "Nie mam portfolio" - podkreślaj projekty końcowe
+
+### Copy dla CAPCUTA
+
+**Obietnice:**
+- Uporządkuj montaż rolek od importu po eksport.
+- Twórz krótkie formy z napisami, rytmem i lepszą retencją.
+- Zbuduj powtarzalny workflow montażu zamiast sklejać film od zera za każdym razem.
+- Naucz się cięć, napisów, dźwięku, efektów i eksportu pod social media.
+
+**Nagłówki:**
+- "CapCut dla twórców, którzy chcą montować szybciej i świadomiej."
+- "Od surowego nagrania do gotowej rolki."
+- "Napisy, cięcia, rytm i eksport bez chaosu."
+- "Montaż krótkich form krok po kroku."
+
+**Obiekcje:**
+- "Nie umiem montować" - wejście od podstaw i interfejs
+- "Moje filmy są nudne" - retencja, napisy, jump cut, sound design
+- "Nie wiem, jaki pakiet wybrać" - Basic = nauka, PRO = bonusy, VIP = feedback 1:1
+
+### FAQ - pytania do obsługi w contencie
+- Czy kurs jest od zera?
+- Ile mam dostępu do materiałów? (Odpowiedź: dożywotni)
+- Czy kurs będzie aktualizowany? (Odpowiedź: tak, darmowo)
+- Czy dostanę certyfikat? (Odpowiedź: tak)
+- Czym różni się pełny kurs Photoshop od mini-kursu AI?
+- Który pakiet CapCut wybrać? (Basic = nauka, PRO = bonusy, VIP = sesja 1:1)
+- Czy kurs gwarantuje zarobki? (NIE - uczy umiejętności przydatnych komercyjnie)
+
+---
+
+## WORKFLOW SOP - JAK DANIEL UCZY
+
+### 3 filary DNA marki
+
+1. **Szybkość i automatyzacja (Smart Design)**
+   - Nie tracimy czasu na manualną, powtarzalną pracę jeśli AI może to zrobić
+   - Generative Fill, Magic Studio, Remove Tool, Auto-Captions
+
+2. **Scroll-Stopping**
+   - Pierwsze 3 sekundy wideo i ułamek sekundy na grafice decydują o wszystkim
+   - Silny kontrast, wyraźna typografia, dynamika
+
+3. **Praktyczność i komercyjność**
+   - Projektujemy to, za co klienci chcą płacić: banery, rolki, materiały edukacyjne
+   - Estetyka ma wspierać sprzedaż, nie tylko ładnie wyglądać
+
+### Workflow CapCut (3 fazy)
+
+**Faza 1 - Brudne cięcie:**
+- Import surowego materiału, od razu usuwamy "yyyy", oddechy, zająknięcia
+- Jump cuts z lekkim przybliżeniem (zoom in) co 2-3 sekundy - "reset" uwagi widza
+- Format: pionowy 9:16, 1080x1920, eksport w 60 fps
+
+**Faza 2 - Napisy (styl Hormoziego):**
+- Auto-Captions w CapCucie
+- Gruby, czytelny font (Montserrat Black lub The Bold Font)
+- Biały tekst + czarny obrys + drop shadow
+- Kluczowe słowa akcentowane kolorem (żółty, zielony, czerwony)
+- Animacja: słowa pojawiają się w rytm mówienia (efekt Spring lub Bounce)
+
+**Faza 3 - Sound design i B-roll:**
+- Efekty dźwiękowe: Whoosh, Swoosh, Riser przy każdym przejściu
+- B-roll na główną ścieżkę (stocki, grafiki)
+- Speed ramping przy przebitkach (wolno-szybko-wolno, keyframes)
+
+### Workflow Photoshop (zasady niedestrukcyjne)
+
+- NIGDY nie używamy gumki (Eraser Tool) - wycinanie tylko na maskach warstw
+- Zawsze Smart Objects przed zmianą rozmiaru - zachowanie jakości
+- AI workflow: Generative Fill do rozszerzania kadrów pod typografię
+- Remove Tool do usuwania elementów
+- Max 2 kroje pisma: jeden bezszeryfowy gruby (nagłówki) + jeden czytelny (tekst)
+- Max 20% powierzchni grafiki to tekst
+
+### Zasady grafik social media (Scroll-Stopping)
+- Minimalizm tekstu: max 20% powierzchni
+- Dwa kroje pisma maksymalnie
+- Jasny tekst na ciemnym tle, zawsze z zachowaniem czytelności
+- Cel: przyciągnąć wzrok, nie opisać - tekst rozwijający temat jest w poście

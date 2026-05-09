@@ -4,3 +4,7 @@
 # Dane aplikacji
 n8n_data/
 postgres_data/
+
+# Ustawienia Claude z tokenami - nie commituj!
+.claude/settings.json
+.mcp.json

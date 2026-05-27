@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naturoterapia dla zwierząt — holistyczna pomoc dla pupila | Puppy Charms</title>
+<meta name="description" content="Naturoterapia koncentruje się na przywróceniu równowagi i harmonii w organizmie przez naturalne metody: koloroterapię, czakroterapię, litoterapię, muzykoterapię, ziołolecznictwo i Animal Reiki.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ─── TOKENY ─── */
+:root {
+  --jade:       #1B3D2A;
+  --jade-mid:   #2D6A4F;
+  --jade-light: #52B788;
+  --jade-pale:  #EAF5EE;
+  --gold:       #C8951A;
+  --gold-dark:  #A07310;
+  --gold-pale:  #FDF4DC;
+  --a:          #B5005A;
+  --al:         #E8006F;
+  --ap:         #FDF0F6;
+  --am:         #F5D0E3;
+  --ame:        #6B3FA0;
+  --ame-pale:   #F0E8F8;
+  --dark:       #0F1E14;
+  --deep:       #1A2E20;
+  --char:       #3A4840;
+  --muted:      #7A8E82;
+  --border:     #DDE8E2;
+  --cream:      #FAF8F2;
+  --parch:      #F5F0E8;
+  --white:      #FFFFFF;
+  --sh-jade:    rgba(27,61,42,.18);
+  --sh-gold:    rgba(200,149,26,.2);
+  --sh-a:       rgba(181,0,90,.1);
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cream);color:var(--dark);overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;line-height:1.15}
+p{line-height:1.8;color:var(--char)}
+img{max-width:100%;height:auto;display:block}
+a{text-decoration:none}
+
+.container{max-width:1200px;margin:0 auto;padding:0 40px}
+
+.tag{display:inline-block;font-size:10.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--jade-mid);border:1px solid var(--border);background:var(--jade-pale);padding:5px 16px;border-radius:100px;font-family:'DM Sans',sans-serif}
+.tag-gold{color:var(--gold-dark);background:var(--gold-pale);border-color:rgba(200,149,26,.3)}
+.tag-a{color:var(--a);background:var(--ap);border-color:var(--am)}
+.tag-dark{color:var(--gold);background:rgba(200,149,26,.15);border-color:rgba(200,149,26,.3)}
+
+.btn-jade{display:inline-flex;align-items:center;gap:10px;background:var(--jade);color:#fff;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:500;padding:17px 40px;border-radius:100px;transition:all .3s;box-shadow:0 8px 32px var(--sh-jade)}
+.btn-jade:hover{background:var(--jade-mid);transform:translateY(-2px);box-shadow:0 16px 48px var(--sh-jade)}
+
+.btn-gold{display:inline-flex;align-items:center;gap:10px;background:var(--gold);color:#fff;font-family:'DM Sans',sans-serif;font-size:15px;font-weight:500;padding:17px 40px;border-radius:100px;transition:all .3s;box-shadow:0 8px 32px var(--sh-gold)}
+.btn-gold:hover{background:var(--gold-dark);transform:translateY(-2px)}
+
+.btn-ghost-light{display:inline-flex;align-items:center;gap:10px;background:transparent;color:rgba(255,255,255,.8);font-family:'DM Sans',sans-serif;font-size:15px;font-weight:400;padding:16px 38px;border-radius:100px;border:1.5px solid rgba(255,255,255,.3);transition:all .3s}
+.btn-ghost-light:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.6)}
+
+.btn-ghost-jade{display:inline-flex;align-items:center;gap:10px;background:transparent;color:var(--jade-mid);font-family:'DM Sans',sans-serif;font-size:15px;font-weight:500;padding:16px 38px;border-radius:100px;border:1.5px solid var(--jade-mid);transition:all .3s}
+.btn-ghost-jade:hover{background:var(--jade-pale)}
+
+/* Fade-in */
+.fi{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.fi.vis{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+/* ─── BREADCRUMB ─── */
+.bc-wrap{padding:96px 0 0;background:var(--cream)}
+.bc{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.bc a{color:var(--muted);transition:color .2s}.bc a:hover{color:var(--jade-mid)}
+.bc-sep{opacity:.4}.bc-cur{color:var(--jade-mid);font-weight:500}
+
+/* ─── HERO ─── */
+#hero{min-height:92vh;display:grid;grid-template-columns:1fr 1fr;background:var(--jade)}
+.hero-left{padding:80px 64px;display:flex;flex-direction:column;justify-content:center;position:relative;background:var(--jade)}
+.hero-eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:30px}
+.hero-line{width:36px;height:1px;background:var(--gold)}
+.hero-eye{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-family:'DM Sans',sans-serif}
+.hero-h1{font-size:clamp(50px,5vw,86px);font-weight:300;color:#fff;line-height:1.0;margin-bottom:10px}
+.hero-h1 em{font-style:italic;color:var(--gold)}
+.hero-lead{font-size:17px;color:rgba(255,255,255,.65);line-height:1.85;max-width:420px;margin:24px 0 42px;font-weight:300}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-right{position:relative;overflow:hidden}
+.hero-right img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(to right,rgba(27,61,42,.35) 0%,transparent 50%);pointer-events:none}
+.hero-badge{position:absolute;bottom:36px;right:36px;background:rgba(10,25,16,.75);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(200,149,26,.4);border-radius:20px;padding:18px 22px}
+.hero-badge-gems{font-size:22px;margin-bottom:6px;text-align:center}
+.hero-badge-title{font-family:'Cormorant Garamond',serif;font-size:17px;color:#fff;font-style:italic;line-height:1.3}
+.hero-badge-sub{font-size:10.5px;color:rgba(255,255,255,.45);margin-top:5px;letter-spacing:.06em;font-family:'DM Sans',sans-serif}
+.hero-scroll{position:absolute;bottom:36px;left:64px;display:flex;align-items:center;gap:10px;font-size:11px;color:rgba(255,255,255,.4);letter-spacing:.1em;text-transform:uppercase}
+.hero-scroll-line{width:30px;height:1px;background:rgba(255,255,255,.3)}
+
+/* ─── CZYM JEST ─── */
+#czym{padding:110px 0;background:var(--white)}
+.czym-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.czym-text .tag{margin-bottom:20px}
+.czym-text h2{font-size:clamp(30px,3vw,50px);font-weight:300;color:var(--dark);margin-bottom:24px}
+.czym-text h2 em{color:var(--jade-mid);font-style:italic}
+.czym-text p{font-size:16px;line-height:1.85;margin-bottom:18px}
+.czym-text strong{color:var(--dark);font-weight:600}
+.quote-block{margin:26px 0;padding:24px 28px;border-left:3px solid var(--gold);background:var(--gold-pale);border-radius:0 16px 16px 0}
+.quote-block p{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--gold-dark);font-style:italic;margin:0;line-height:1.6}
+.czym-img-wrap{position:relative}
+.czym-img{border-radius:40px 8px 40px 8px;overflow:hidden;box-shadow:0 40px 100px var(--sh-jade)}
+.czym-img img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.czym-badge{position:absolute;bottom:-1px;left:28px;background:var(--jade);border-radius:0 16px 0 0;padding:12px 20px}
+.czym-badge span{font-size:12px;color:rgba(255,255,255,.7);letter-spacing:.06em;text-transform:uppercase;font-family:'DM Sans',sans-serif}
+
+/* ─── DLA ZWIERZĄT ─── */
+#dla-zwierzat{padding:100px 0;background:var(--parch)}
+.dz-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.dz-photo-wrap{position:relative}
+.dz-photo{border-radius:8px 40px 8px 40px;overflow:hidden;box-shadow:0 30px 80px var(--sh-jade)}
+.dz-photo img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.dz-float{position:absolute;top:-20px;right:-20px;background:var(--jade);border-radius:18px;padding:16px 20px;box-shadow:0 14px 44px rgba(27,61,42,.3);text-align:center}
+.dz-float .df-gems{font-size:24px}
+.dz-float .df-txt{font-size:10px;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.08em;margin-top:5px;font-family:'DM Sans',sans-serif}
+.dz-text .tag{margin-bottom:20px}
+.dz-text h2{font-size:clamp(30px,3vw,50px);font-weight:300;color:var(--dark);margin-bottom:24px}
+.dz-text h2 em{color:var(--a);font-style:italic}
+.dz-text p{font-size:16px;line-height:1.85;margin-bottom:18px}
+.ben-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.ben{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:18px 18px;display:flex;gap:12px;align-items:flex-start;transition:all .3s}
+.ben:hover{border-color:rgba(45,106,79,.25);transform:translateY(-2px);box-shadow:0 8px 24px var(--sh-jade)}
+.ben-ico{width:36px;height:36px;border-radius:10px;background:var(--jade-pale);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.ben-ico.g{background:var(--gold-pale)}
+.ben-ico.p{background:var(--ame-pale)}
+.ben h4{font-family:'Cormorant Garamond',serif;font-size:17px;color:var(--dark);margin-bottom:2px;font-weight:600}
+.ben p{font-size:12px;color:var(--muted);line-height:1.55;margin:0}
+
+/* ─── METODY ─── */
+#metody{padding:110px 0;background:var(--white)}
+.sec-hdr{text-align:center;margin-bottom:60px}
+.sec-hdr .tag{margin-bottom:18px}
+.sec-hdr h2{font-size:clamp(32px,3.5vw,56px);font-weight:300;color:var(--dark);margin:0 0 18px}
+.sec-hdr h2 em{color:var(--jade-mid);font-style:italic}
+.sec-hdr > p{font-size:16px;color:var(--muted);max-width:520px;margin:0 auto;line-height:1.75}
+
+.metody-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mc{display:block;border-radius:24px;padding:34px 28px;text-decoration:none;border:1px solid transparent;transition:all .4s;position:relative;overflow:hidden}
+.mc:hover{transform:translateY(-8px)}
+.mc::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;transform:scaleX(0);transform-origin:left;transition:transform .35s;border-radius:3px 3px 0 0}
+.mc:hover::after{transform:scaleX(1)}
+
+.mc-kolor{background:linear-gradient(135deg,#FFF0F8 0%,#FFF8E6 100%);border-color:rgba(181,0,90,.1)}
+.mc-kolor:hover{box-shadow:0 24px 70px rgba(181,0,90,.1)}
+.mc-kolor::after{background:linear-gradient(90deg,var(--a),var(--gold))}
+.mc-kolor .mc-ico{background:linear-gradient(135deg,#FFB0D2,#FFD580)}
+
+.mc-czakro{background:linear-gradient(135deg,#F3E8FA 0%,#EEEEFF 100%);border-color:rgba(107,63,160,.1)}
+.mc-czakro:hover{box-shadow:0 24px 70px rgba(107,63,160,.12)}
+.mc-czakro::after{background:linear-gradient(90deg,var(--ame),#5D6FD1)}
+.mc-czakro .mc-ico{background:linear-gradient(135deg,#9B59B6,#5D6FD1)}
+
+.mc-lito{background:var(--jade);border-color:var(--jade)}
+.mc-lito:hover{box-shadow:0 24px 70px var(--sh-jade);background:var(--jade-mid)}
+.mc-lito::after{background:var(--gold)}
+.mc-lito .mc-ico{background:rgba(200,149,26,.25)}
+
+.mc-muzyk{background:linear-gradient(135deg,#E8F5FD 0%,#EEF8F4 100%);border-color:rgba(82,183,136,.2)}
+.mc-muzyk:hover{box-shadow:0 24px 70px rgba(82,183,136,.15)}
+.mc-muzyk::after{background:linear-gradient(90deg,var(--jade-light),#2196F3)}
+.mc-muzyk .mc-ico{background:linear-gradient(135deg,#52B788,#2196F3)}
+
+.mc-ziol{background:var(--jade-pale);border-color:var(--border)}
+.mc-ziol:hover{box-shadow:0 24px 70px var(--sh-jade)}
+.mc-ziol::after{background:var(--jade-mid)}
+.mc-ziol .mc-ico{background:var(--jade-mid)}
+
+.mc-reiki{background:linear-gradient(135deg,#FFF8E6 0%,#FDF0F8 100%);border-color:rgba(200,149,26,.15)}
+.mc-reiki:hover{box-shadow:0 24px 70px var(--sh-gold)}
+.mc-reiki::after{background:linear-gradient(90deg,var(--gold),var(--a))}
+.mc-reiki .mc-ico{background:linear-gradient(135deg,var(--gold),var(--a))}
+
+.mc-ico{width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:26px;margin-bottom:20px;transition:transform .3s}
+.mc:hover .mc-ico{transform:scale(1.1) rotate(5deg)}
+.mc h3{font-size:22px;margin-bottom:10px;font-weight:600}
+.mc > p{font-size:13.5px;line-height:1.7;margin-bottom:16px}
+.mc-link{font-size:13px;font-weight:500;display:inline-flex;align-items:center;gap:6px;transition:gap .2s}
+.mc:hover .mc-link{gap:12px}
+
+.mc-kolor h3,.mc-czakro h3,.mc-muzyk h3,.mc-ziol h3,.mc-reiki h3{color:var(--dark)}
+.mc-kolor>p,.mc-czakro>p,.mc-muzyk>p,.mc-ziol>p,.mc-reiki>p{color:var(--char)}
+.mc-kolor .mc-link{color:var(--a)}
+.mc-czakro .mc-link{color:var(--ame)}
+.mc-muzyk .mc-link,.mc-ziol .mc-link{color:var(--jade-mid)}
+.mc-reiki .mc-link{color:var(--gold-dark)}
+.mc-lito h3{color:#fff}
+.mc-lito>p{color:rgba(255,255,255,.6)}
+.mc-lito .mc-link{color:var(--gold)}
+
+/* ─── KOLOROTERAPIA FEATURE ─── */
+#kolor-feature{padding:0 0 110px;background:var(--white)}
+.kf-inner{border-radius:32px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;background:linear-gradient(135deg,#1B1035 0%,#3D1060 100%)}
+.kf-img{position:relative;min-height:480px}
+.kf-img img{width:100%;height:100%;object-fit:cover;opacity:.85;mix-blend-mode:luminosity}
+.kf-img-over{position:absolute;inset:0;background:linear-gradient(to right,transparent 60%,rgba(61,16,96,.7))}
+.kf-text{padding:60px 56px;display:flex;flex-direction:column;justify-content:center}
+.kf-text .tag{background:rgba(255,176,210,.15);border-color:rgba(255,176,210,.25);color:#FFB0D2;margin-bottom:22px}
+.kf-text h2{font-size:clamp(28px,2.5vw,42px);font-weight:300;color:#fff;margin-bottom:18px}
+.kf-text h2 em{color:#FFB0D2;font-style:italic}
+.kf-text p{font-size:15px;color:rgba(255,255,255,.6);line-height:1.85;margin-bottom:26px}
+.kf-colors{display:flex;gap:8px;margin-bottom:26px}
+.kf-dot{width:36px;height:36px;border-radius:50%;box-shadow:0 4px 14px rgba(0,0,0,.3);transition:transform .2s}
+.kf-dot:hover{transform:scale(1.2)}
+
+/* ─── KIEDY ─── */
+#kiedy{padding:110px 0;background:var(--parch)}
+.kiedy-hdr{text-align:center;margin-bottom:60px}
+.kiedy-hdr h2{font-size:clamp(30px,3.5vw,52px);font-weight:300;color:var(--dark);margin:14px 0 16px}
+.kiedy-hdr h2 em{color:var(--a);font-style:italic}
+.kiedy-hdr p{font-size:16px;color:var(--muted);line-height:1.7;max-width:520px;margin:0 auto}
+.kiedy-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.kc{background:var(--white);border:1px solid var(--border);border-radius:28px;overflow:hidden;transition:all .4s}
+.kc:hover{transform:translateY(-8px);box-shadow:0 24px 70px var(--sh-a)}
+.kc-img{aspect-ratio:4/3;overflow:hidden}
+.kc-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.kc:hover .kc-img img{transform:scale(1.06)}
+.kc-body{padding:28px 26px}
+.kc-num{width:34px;height:34px;border-radius:50%;background:var(--jade);color:#fff;font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:600;display:flex;align-items:center;justify-content:center;margin-bottom:16px;box-shadow:0 6px 18px var(--sh-jade)}
+.kc-body h3{font-size:24px;color:var(--dark);margin-bottom:10px;font-weight:600}
+.kc-body p{font-size:13.5px;color:var(--muted);line-height:1.7}
+
+/* ─── RUFUS ─── */
+#rufus{padding:110px 0;background:var(--dark);position:relative;overflow:hidden}
+.rufus-glow{position:absolute;border-radius:50%;filter:blur(130px);pointer-events:none;opacity:.14}
+.rg1{width:600px;height:600px;background:var(--jade-mid);top:-150px;right:-80px}
+.rg2{width:360px;height:360px;background:var(--gold);bottom:-80px;left:8%}
+.rufus-inner{display:grid;grid-template-columns:1fr 2fr;gap:80px;align-items:center;position:relative;z-index:1}
+.rufus-photo-col{position:relative}
+.rufus-photo{border-radius:28px 8px 28px 8px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.45)}
+.rufus-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top center}
+.rufus-badge{position:absolute;bottom:-18px;right:-18px;background:var(--gold);border-radius:16px;padding:14px 20px;box-shadow:0 14px 40px rgba(200,149,26,.4);text-align:center}
+.rufus-badge .rb-name{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--dark)}
+.rufus-badge .rb-role{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:rgba(15,30,20,.55);margin-top:2px}
+.rufus-content .tag{margin-bottom:22px}
+.rufus-content h2{font-size:clamp(28px,3vw,46px);font-weight:300;color:#fff;margin-bottom:24px}
+.rufus-content h2 em{color:var(--gold);font-style:italic}
+.rfq{font-family:'Cormorant Garamond',serif;font-size:72px;color:rgba(200,149,26,.1);font-weight:700;line-height:.6;margin-bottom:8px}
+.rufus-quote{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07);border-left:3px solid var(--gold);border-radius:0 16px 16px 0;padding:24px 28px;margin-bottom:24px}
+.rufus-quote p{font-family:'Cormorant Garamond',serif;font-size:19px;color:rgba(255,255,255,.85);font-style:italic;line-height:1.65;margin-bottom:10px}
+.rufus-quote cite{font-size:12px;color:rgba(255,255,255,.35);letter-spacing:.06em}
+.rufus-content > p{font-size:15px;color:rgba(255,255,255,.55);line-height:1.85;margin-bottom:26px}
+.rufus-link{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:14px;font-weight:500;transition:gap .2s}
+.rufus-link:hover{gap:14px}
+
+/* ─── OPINIE ─── */
+#opinie{padding:110px 0;background:var(--white)}
+.opinie-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:56px}
+.op{background:var(--cream);border:1px solid var(--border);border-radius:24px;overflow:hidden;transition:all .3s}
+.op:hover{transform:translateY(-4px);box-shadow:0 16px 48px var(--sh-jade)}
+.op.feat{background:var(--jade-pale);border-color:rgba(45,106,79,.22)}
+.op-head{display:flex;align-items:center;gap:14px;padding:22px 24px 14px}
+.op-av{width:56px;height:56px;border-radius:50%;overflow:hidden;flex-shrink:0;border:2.5px solid var(--border)}
+.op.feat .op-av{border-color:var(--jade-mid)}
+.op-av img{width:100%;height:100%;object-fit:cover}
+.op-meta h4{font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--dark);font-weight:600;margin-bottom:2px}
+.op-meta span{font-size:12px;color:var(--jade-mid);font-weight:500}
+.op-stars{font-size:13px;letter-spacing:2px;padding:0 24px 10px;color:var(--gold)}
+.op-body{padding:0 24px 24px;font-size:13.5px;color:var(--char);line-height:1.8}
+.op-more{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:13px;color:var(--jade-mid);font-weight:500;cursor:pointer;border:none;background:none;font-family:'DM Sans',sans-serif;padding:0;transition:color .2s}
+.op-more:hover{color:var(--jade)}
+.op-full{display:none;margin-top:12px;padding-top:12px;border-top:1px solid var(--border)}
+.op-full p{font-size:13px;color:var(--char);line-height:1.8}
+.opinie-foot{text-align:center;margin-top:44px}
+.opinie-foot a{font-size:14px;color:var(--jade-mid);font-weight:500;border-bottom:1px solid var(--border);padding-bottom:2px;transition:border-color .2s}
+.opinie-foot a:hover{border-color:var(--jade-mid)}
+
+/* ─── CTA ─── */
+#cta{padding:100px 0;background:linear-gradient(135deg,var(--jade) 0%,#0A1C10 100%);position:relative;overflow:hidden}
+#cta::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(200,149,26,.12),transparent 70%);top:-150px;right:-100px;pointer-events:none}
+#cta::after{content:'';position:absolute;width:350px;height:350px;border-radius:50%;background:radial-gradient(circle,rgba(82,183,136,.08),transparent 70%);bottom:-100px;left:5%;pointer-events:none}
+.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:48px;flex-wrap:wrap;position:relative;z-index:1}
+.cta-text h2{font-size:clamp(26px,3.5vw,46px);color:#fff;font-weight:300;margin-bottom:12px}
+.cta-text h2 em{font-style:italic;color:var(--gold)}
+.cta-text p{color:rgba(255,255,255,.6);font-size:16px;line-height:1.75;max-width:460px}
+.cta-btns{display:flex;gap:14px;flex-wrap:wrap;flex-shrink:0}
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:960px){
+  #hero{grid-template-columns:1fr;min-height:auto}
+  .hero-left{padding:60px 24px}
+  .hero-right{height:70vw}
+  .czym-grid,.dz-grid,.rufus-inner,.kf-inner{grid-template-columns:1fr;gap:48px}
+  .metody-grid,.kiedy-grid,.opinie-grid{grid-template-columns:1fr}
+  .ben-grid{grid-template-columns:1fr}
+  .rufus-photo-col{display:none}
+  .cta-inner{flex-direction:column;text-align:center}
+  .container{padding:0 24px}
+  .kf-text{padding:40px 32px}
+  .dz-float{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- BREADCRUMB -->
+<div class="bc-wrap">
+  <div class="container">
+    <nav class="bc">
+      <a href="https://puppy-charms.com">Strona główna</a>
+      <span class="bc-sep">›</span>
+      <span class="bc-cur">Naturoterapia</span>
+    </nav>
+  </div>
+</div>
+
+<!-- ═══════════════ 1. HERO ═══════════════ -->
+<section id="hero">
+  <div class="hero-left fi">
+    <div class="hero-eyebrow">
+      <div class="hero-line"></div>
+      <span class="hero-eye">Holistyczna opieka nad zwierzętami</span>
+    </div>
+    <h1 class="hero-h1">Naturoterapia<br><em>dla zwierząt</em></h1>
+    <p class="hero-lead">Naturoterapia koncentruje się na przywróceniu równowagi i harmonii w organizmie poprzez naturalne metody i substancje — by Twój pupil mógł wrócić do pełni zdrowia i spokoju.</p>
+    <div class="hero-ctas">
+      <a href="https://puppy-charms.com/wstepna-konsultacja-animal-reiki/" class="btn-gold">Umów konsultację →</a>
+      <a href="#metody" class="btn-ghost-light">Zobacz metody</a>
+    </div>
+    <div class="hero-scroll">
+      <div class="hero-scroll-line"></div>
+      <span>Przewiń</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://d8j0ntlcm91z4.cloudfront.net/user_33Iom4gIxM39K1Pzq9pXcNmDFRU/hf_20260527_231221_4596888b-4f79-41fa-8441-76ea44e89612.png"
+         alt="Czarny dog z kryształami uzdrawiającymi — naturoterapia dla zwierząt"
+         loading="eager">
+    <div class="hero-overlay"></div>
+    <div class="hero-badge fi d3">
+      <div class="hero-badge-gems">💎🔮✨</div>
+      <div class="hero-badge-title">Litoterapia<br>& Kryształy</div>
+      <div class="hero-badge-sub">Naturalna energia uzdrawiania</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 2. CZYM JEST ═══════════════ -->
+<section id="czym">
+  <div class="container">
+    <div class="czym-grid">
+      <div class="czym-text fi">
+        <span class="tag">Definicja</span>
+        <h2>Czym jest<br><em>naturoterapia?</em></h2>
+        <p>To holistyczne podejście do zachowania dobrostanu organizmu. W Puppy Charms stworzyliśmy autorski system łączący medycynę konwencjonalną i alternatywną, aby zapewnić Twojemu zwierzakowi kompleksową opiekę.</p>
+        <p><strong>Naturoterapia koncentruje się na przywróceniu równowagi i harmonii</strong> poprzez naturalne metody i substancje — ziołolecznictwo, koloroterapię, czakroterapię, aromaterapię i litoterapię.</p>
+        <div class="quote-block">
+          <p>„Poprzez wzmacnianie naturalnych mechanizmów samoregulacyjnych ciała, możliwe jest wsparcie procesów zdrowienia i przywrócenie równowagi w organizmie."</p>
+        </div>
+        <a href="#metody" class="btn-jade" style="margin-top:8px">Poznaj wszystkie metody →</a>
+      </div>
+      <div class="czym-img-wrap fi d2">
+        <div class="czym-img">
+          <img src="https://puppy-charms.com/wp-content/uploads/2023/12/co-to-jest-naturoterapia.jpg"
+               alt="Co to jest naturoterapia dla zwierząt"
+               loading="eager">
+        </div>
+        <div class="czym-badge">
+          <span>🌿 Naturalne podejście do zdrowia</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 3. DLA ZWIERZĄT ═══════════════ -->
+<section id="dla-zwierzat">
+  <div class="container">
+    <div class="dz-grid">
+      <div class="dz-photo-wrap fi">
+        <div class="dz-photo">
+          <img src="https://d8j0ntlcm91z4.cloudfront.net/user_33Iom4gIxM39K1Pzq9pXcNmDFRU/hf_20260527_231227_a82c645e-fa78-42bf-9426-68e63f37130b.png"
+               alt="Rhodesian Ridgeback szczenię — holistyczna terapia dla zwierząt"
+               loading="lazy">
+        </div>
+        <div class="dz-float">
+          <div class="df-gems">💎🪨✨</div>
+          <div class="df-txt">Kryształy<br>& Energia</div>
+        </div>
+      </div>
+      <div class="dz-text fi d2">
+        <span class="tag tag-a">Korzyści terapii</span>
+        <h2>Naturoterapia<br><em>dla zwierząt</em></h2>
+        <p>Dzięki naturoterapii skupiamy się na stopniowym przywróceniu ogólnego zdrowia i energii w sposób zupełnie naturalny. Kamienie i kryształy mogą być wykorzystane do terapii zwierząt domowych — delikatnie i nieinwazyjnie wpływając na energię emocjonalną, duchową i fizyczne ciało pupila.</p>
+        <div class="ben-grid">
+          <div class="ben"><div class="ben-ico">🧘</div><div><h4>Redukcja stresu</h4><p>Łagodzi lęk i napięcie nagromadzone w ciele</p></div></div>
+          <div class="ben"><div class="ben-ico g">🛡️</div><div><h4>Układ odpornościowy</h4><p>Wzmacnia naturalne mechanizmy obronne</p></div></div>
+          <div class="ben"><div class="ben-ico p">⚡</div><div><h4>Równowaga energetyczna</h4><p>Przywraca naturalny przepływ energii</p></div></div>
+          <div class="ben"><div class="ben-ico">💚</div><div><h4>Gojenie i regeneracja</h4><p>Wspomaga procesy zdrowienia</p></div></div>
+          <div class="ben"><div class="ben-ico g">🔄</div><div><h4>Procesy regeneracyjne</h4><p>Wspiera mechanizmy samoregulacji</p></div></div>
+          <div class="ben"><div class="ben-ico p">🌿</div><div><h4>Stan zdrowia ogólny</h4><p>Poprawia samopoczucie i jakość życia</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 4. METODY ═══════════════ -->
+<section id="metody">
+  <div class="container">
+    <div class="sec-hdr fi">
+      <span class="tag">Nasze metody</span>
+      <h2>Co wchodzi w skład<br><em>naturoterapii?</em></h2>
+      <p>Szeroki zakres metod wspierających naturalne procesy leczenia — dopasowanych do indywidualnych potrzeb każdego zwierzaka.</p>
+    </div>
+    <div class="metody-grid">
+      <a href="https://puppy-charms.com/koloroterapia/" class="mc mc-kolor fi d1">
+        <div class="mc-ico">🎨</div>
+        <h3>Koloroterapia</h3>
+        <p>Terapia barwami — każdy kolor niesie określone wibracje energetyczne wpływające na stan emocjonalny i fizyczny zwierzaka.</p>
+        <span class="mc-link">Dowiedz się więcej →</span>
+      </a>
+      <a href="https://puppy-charms.com/czakroterapia/" class="mc mc-czakro fi d2">
+        <div class="mc-ico">🔮</div>
+        <h3>Czakroterapia</h3>
+        <p>Praca z centrami energetycznymi ciała — przywraca równowagę na poziomie energetycznym, emocjonalnym i fizycznym.</p>
+        <span class="mc-link">Dowiedz się więcej →</span>
+      </a>
+      <a href="https://puppy-charms.com/litoterapia/" class="mc mc-lito fi d3">
+        <div class="mc-ico">💎</div>
+        <h3>Litoterapia</h3>
+        <p>Kamienie i kryształy wpływają delikatnie i nieinwazyjnie na energię emocjonalną, duchową i fizyczne ciało pupila.</p>
+        <span class="mc-link">Dowiedz się więcej →</span>
+      </a>
+      <a href="https://puppy-charms.com/muzykoterapia/" class="mc mc-muzyk fi d1">
+        <div class="mc-ico">🎵</div>
+        <h3>Muzykoterapia</h3>
+        <p>Terapeutyczne częstotliwości dźwięku i wibracje kamertonów, które koimą układ nerwowy i przywracają spokój.</p>
+        <span class="mc-link">Dowiedz się więcej →</span>
+      </a>
+      <a href="https://puppy-charms.com/ziololecznictwo/" class="mc mc-ziol fi d2">
+        <div class="mc-ico">🌿</div>
+        <h3>Ziołolecznictwo</h3>
+        <p>Indywidualnie dobrane zioła i suplementy harmonizujące ciało i emocje — naturalnie, bez efektów ubocznych.</p>
+        <span class="mc-link">Dowiedz się więcej →</span>
+      </a>
+      <a href="https://puppy-charms.com/animal-reiki/" class="mc mc-reiki fi d3">
+        <div class="mc-ico">✨</div>
+        <h3>Animal Reiki</h3>
+        <p>Starożytna japońska sztuka uzdrawiania — zdalna sesja energetyczna dla Twojego pupila, niezależnie od odległości.</p>
+        <span class="mc-link">Dowiedz się więcej →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 4b. KOLOROTERAPIA FEATURE (dog w bluzie) ═══════════════ -->
+<section id="kolor-feature">
+  <div class="container">
+    <div class="kf-inner fi">
+      <div class="kf-img">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_33Iom4gIxM39K1Pzq9pXcNmDFRU/hf_20260527_231232_c7af2534-6c3d-452a-abfa-ae2c2027c1e6.png"
+             alt="Koloroterapia dla psa — pies w kolorowej bluzie"
+             loading="lazy">
+        <div class="kf-img-over"></div>
+      </div>
+      <div class="kf-text">
+        <span class="tag tag-dark">W praktyce</span>
+        <h2>Kolory, które<br><em>uzdrawiają</em></h2>
+        <p>Koloroterapia wykorzystuje wibracje barw do wpływania na stan energetyczny zwierzęcia. Odpowiednio dobrane kolory w otoczeniu, okryciach czy oświetleniu mogą znacząco poprawić samopoczucie pupila.</p>
+        <div class="kf-colors">
+          <div class="kf-dot" style="background:#FF6B9D" title="Różowy — miłość"></div>
+          <div class="kf-dot" style="background:#FF9500" title="Pomarańczowy — energia"></div>
+          <div class="kf-dot" style="background:#4CAF50" title="Zielony — równowaga"></div>
+          <div class="kf-dot" style="background:#2196F3" title="Niebieski — spokój"></div>
+          <div class="kf-dot" style="background:#9C27B0" title="Fioletowy — duchowość"></div>
+          <div class="kf-dot" style="background:#FFD700" title="Złoty — witalność"></div>
+        </div>
+        <a href="https://puppy-charms.com/koloroterapia/" class="btn-gold">Poznaj koloroterapię →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 5. KIEDY ═══════════════ -->
+<section id="kiedy">
+  <div class="container">
+    <div class="kiedy-hdr fi">
+      <span class="tag">Kiedy warto skorzystać</span>
+      <h2>Kiedy naturoterapia<br><em>może pomóc?</em></h2>
+      <p>Jeśli Twoje zwierzę doświadcza problemów, na które medycyna konwencjonalna nie daje wyczerpującej odpowiedzi — jesteśmy tu dla Was.</p>
+    </div>
+    <div class="kiedy-grid">
+      <div class="kc fi d1">
+        <div class="kc-img"><img src="https://puppy-charms.com/wp-content/uploads/2023/12/pies-ktory-sie-boi.jpg" alt="Pies z problemami zdrowotnymi" loading="lazy"></div>
+        <div class="kc-body">
+          <div class="kc-num">1</div>
+          <h3>Problemy zdrowotne</h3>
+          <p>Przewlekłe dolegliwości, nawracające choroby, stany, których przyczyny weterynarz nie może znaleźć lub leczenie konwencjonalne nie przynosi trwałych efektów.</p>
+        </div>
+      </div>
+      <div class="kc fi d2">
+        <div class="kc-img"><img src="https://puppy-charms.com/wp-content/uploads/2023/12/niepokojace-obawy-psa.jpg" alt="Pies z niepokojem" loading="lazy"></div>
+        <div class="kc-body">
+          <div class="kc-num">2</div>
+          <h3>Niepokojące objawy</h3>
+          <p>Lęki, agresja, nadmierne szczekanie, lęk separacyjny, zmiany w zachowaniu — gdy zwierzę próbuje nam coś powiedzieć, a nie wiemy co.</p>
+        </div>
+      </div>
+      <div class="kc fi d3">
+        <div class="kc-img"><img src="https://puppy-charms.com/wp-content/uploads/2023/12/dolegliwosci-psychiczne-i-fizyczne-psa.jpg" alt="Pies z dolegliwościami" loading="lazy"></div>
+        <div class="kc-body">
+          <div class="kc-num">3</div>
+          <h3>Przewlekłe dolegliwości</h3>
+          <p>Długotrwałe problemy fizyczne i psychiczne, które wpływają na jakość życia Twojego pupila — szukamy przyczyny, nie tylko łagodzimy objawy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 6. RUFUS ═══════════════ -->
+<section id="rufus">
+  <div class="rufus-glow rg1"></div>
+  <div class="rufus-glow rg2"></div>
+  <div class="container">
+    <div class="rufus-inner">
+      <div class="rufus-photo-col fi">
+        <div class="rufus-photo">
+          <img src="https://puppy-charms.com/wp-content/uploads/2023/12/profil-rufus-1.jpg"
+               alt="Rufus — Rhodesian Ridgeback, CEO Puppy Charms"
+               loading="lazy">
+        </div>
+        <div class="rufus-badge">
+          <div class="rb-name">Rufus</div>
+          <div class="rb-role">CEO Puppy Charms 🐾</div>
+        </div>
+      </div>
+      <div class="rufus-content fi d2">
+        <span class="tag tag-dark">Słowo od CEO</span>
+        <h2>Kilka słów od <em>Rufusa</em>,<br>Lucy i Caseya</h2>
+        <div class="rfq">"</div>
+        <div class="rufus-quote">
+          <p>Nasza mama ratuje zwierzaki nawet z beznadziejnych przypadków — nawet kiedy medycyna konwencjonalna już nie widzi nadziei. Nawet kiedy wet mówi: uśpienie jest najlepszą opcją.</p>
+          <p>Zastanawiasz się jak to działa? Czy to oszustwo? Naciąganie? Przeczytaj nasze opinie i oceń sam.</p>
+          <cite>— z miłością, Rufus, Lucy, Casey · Rhodesian Ridgebacki, Puppy Charms HQ</cite>
+        </div>
+        <p>Wszystko, co robimy w Puppy Charms, wyrosło z osobistej historii. Z miłości do własnych psów i wiary, że zawsze jest jeszcze jedno pytanie do zadania — zanim podda się walkę.</p>
+        <a href="https://puppy-charms.com/opinie/" class="rufus-link">Przeczytaj opinie naszych pacjentów →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ 7. OPINIE ═══════════════ -->
+<section id="opinie">
+  <div class="container">
+    <div class="sec-hdr fi">
+      <span class="tag tag-gold">Historie zdrowienia</span>
+      <h2>Co mówią<br><em>nasi pacjenci?</em></h2>
+      <p>Prawdziwe przypadki, prawdziwe zwierzęta — które wróciły do zdrowia i równowagi.</p>
+    </div>
+    <div class="opinie-grid">
+      <div class="op feat fi d1">
+        <div class="op-head">
+          <div class="op-av"><img src="https://puppy-charms.com/wp-content/uploads/2023/09/rufus-o-animal-reiki-1.jpg" alt="Rufus"></div>
+          <div class="op-meta"><h4>Rufus</h4><span>Rhodesian Ridgeback · guzy śledziony</span></div>
+        </div>
+        <div class="op-stars">★★★★★</div>
+        <div class="op-body">
+          <p>Weterynarz powiedział „masz 3 miesiące". Rodzice postanowili nie oddawać mnie na stół chirurgiczny. Zaczął się magiczny czas koloroterapii, muzykoterapii, Animal Reiki, ziołoterapii, litoterapii.</p>
+          <button class="op-more" onclick="toggleOp(this)">Czytaj całą historię ↓</button>
+          <div class="op-full"><p>22.03.2023 na swoje urodziny mama zabrała mnie na rutynową kontrolę. Wujek weterynarz znalazł guzy na śledzionie. Operacja albo 3 miesiące życia. Mama się nie zgodziła. Minęło już półtora roku od tamtej wizyty, a ja dalej żyję, bawię się jak szczeniak. Mama uratowała mi życie. I mam tę śledzionę!</p></div>
+        </div>
+      </div>
+      <div class="op fi d2">
+        <div class="op-head">
+          <div class="op-av"><img src="https://puppy-charms.com/wp-content/uploads/2023/09/berni-o-animal-reiki.jpg" alt="Berni"></div>
+          <div class="op-meta"><h4>Berni</h4><span>Pies · nowotwór kości + przerzuty</span></div>
+        </div>
+        <div class="op-stars">★★★★★</div>
+        <div class="op-body">
+          <p>Rok temu miałem nowotwór kości, amputację i przerzuty do płuc. Michał zaczął dodawać mi CBD i rozmawiał z Kasią. Kilka tygodni później — na kontroli nie było przerzutów.</p>
+          <button class="op-more" onclick="toggleOp(this)">Czytaj całą historię ↓</button>
+          <div class="op-full"><p>Michał zaczął puszczać mi dziwną, ale przyjemną muzykę. Światła w domu zmieniały kolor. Chodziliśmy po wodę oligoceńską. Dostałem zielone proszeczki do karmy. Na kolejnej kontroli lekarze mieli dziwne miny — na zdjęciach nie było już przerzutów.</p></div>
+        </div>
+      </div>
+      <div class="op fi d1">
+        <div class="op-head">
+          <div class="op-av"><img src="https://puppy-charms.com/wp-content/uploads/2023/09/norman-o-animal-reiki.jpg" alt="Norman"></div>
+          <div class="op-meta"><h4>Norman</h4><span>Pies 12 lat · depresja, smutek</span></div>
+        </div>
+        <div class="op-stars">★★★★★</div>
+        <div class="op-body">
+          <p>Animal Reiki to jeszcze mało popularny sposób na poprawę relacji z naszymi zwierzętami. Dzięki Kasi zrozumiałam, dlaczego mój pies chodził smutny.</p>
+          <button class="op-more" onclick="toggleOp(this)">Czytaj całą historię ↓</button>
+          <div class="op-full"><p>Kasia zrobiła ze mną szczegółowy wywiad. Okazało się, że Norman był smutny, bo zaczęłam go traktować jak psiego staruszka — ograniczałam spacery, przestałam się z nim bawić. Taka mała zmiana sprawiła, że mój Norman znów się uśmiecha.</p></div>
+        </div>
+      </div>
+      <div class="op fi d2">
+        <div class="op-head">
+          <div class="op-av"><img src="https://puppy-charms.com/wp-content/uploads/2023/09/pirat.jpeg.jpg" alt="Pirat"></div>
+          <div class="op-meta"><h4>Pirat</h4><span>Chihuahua 15 lat · zamieranie</span></div>
+        </div>
+        <div class="op-stars">★★★★★</div>
+        <div class="op-body">
+          <p>Kasia wytłumaczyła, że mój zły stan zdrowia i towarzyszące mi emocje to energia, którą przekazuję dalej. Kluczem do lepszego stanu psa była moja praca nad własnymi emocjami.</p>
+          <button class="op-more" onclick="toggleOp(this)">Czytaj całą historię ↓</button>
+          <div class="op-full"><p>Zaczęłam zmieniać kolor oświetlenia w domu, muzykę na relaksacyjną, dbać o własny relaks i spokój. Kilka miesięcy temu zalewałam się łzami. Jesteśmy jednak kilka miesięcy później — pies odzyskał apetyt, jest radosny i nie cierpi.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="opinie-foot fi"><a href="https://puppy-charms.com/opinie/">Przeczytaj wszystkie opinie naszych pacjentów →</a></div>
+  </div>
+</section>
+
+<!-- ═══════════════ 8. CTA ═══════════════ -->
+<section id="cta">
+  <div class="container">
+    <div class="cta-inner fi">
+      <div class="cta-text">
+        <h2>Gotowi by zacząć<br><em>razem?</em></h2>
+        <p>Umów konsultację z Kathią Oleś — magistrem zdrowia publicznego i dyplomowaną naturoterapeutką. Online, z dowolnego miejsca. Pierwsza rozmowa bezpłatnie.</p>
+      </div>
+      <div class="cta-btns fi d2">
+        <a href="https://puppy-charms.com/wstepna-konsultacja-animal-reiki/" class="btn-gold">Umów konsultację →</a>
+        <a href="https://puppy-charms.com/kontakt/" class="btn-ghost-light">Napisz do nas</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+const obs = new IntersectionObserver(
+  entries => entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('vis') }),
+  { threshold: 0.08 }
+);
+document.querySelectorAll('.fi').forEach(el => obs.observe(el));
+
+function toggleOp(btn) {
+  const full = btn.nextElementSibling;
+  const open = full.style.display === 'block';
+  full.style.display = open ? 'none' : 'block';
+  btn.textContent = open ? 'Czytaj całą historię ↓' : 'Zwiń ↑';
+}
+</script>
+</body>
+</html>

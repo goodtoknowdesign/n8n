@@ -5,397 +5,606 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Super. Lekcja leci na Twój e-mail — Goodtoknowdesign</title>
   <meta name="description" content="Sprawdź skrzynkę — darmowa lekcja Rolka Bez Wstydu jest już w drodze." />
+  <!-- Nie indeksuj thank you page -->
+  <meta name="robots" content="noindex, nofollow" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700&display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
       --lime: #C8F000;
       --lime-dark: #a8cc00;
-      --dark: #0D0D0D;
-      --dark-2: #141414;
-      --dark-3: #1C1C1C;
-      --dark-4: #242424;
+      --black: #0A0A0A;
+      --black-2: #111111;
+      --black-3: #1A1A1A;
+      --black-4: #222222;
       --white: #FFFFFF;
-      --gray: #A0A0A0;
-      --gray-light: #D4D4D4;
+      --off-white: #F5F5F3;
+      --gray: #888888;
+      --gray-2: #AAAAAA;
+      --gray-light: #DDDDDD;
     }
 
     html { scroll-behavior: smooth; }
-
     body {
       font-family: 'Inter', sans-serif;
-      background-color: var(--dark);
+      background: var(--black);
       color: var(--white);
-      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
+      overflow-x: hidden;
     }
 
-    main { flex: 1; }
-
-    /* NAV */
+    /* ─── NAV ─── */
     .nav {
-      padding: 20px 24px;
       display: flex;
       align-items: center;
       justify-content: center;
+      padding: 0 40px;
+      height: 64px;
       border-bottom: 1px solid rgba(255,255,255,0.06);
     }
     .nav-logo {
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
       color: var(--white);
       text-decoration: none;
     }
     .nav-logo span { color: var(--lime); }
 
-    /* CONFIRM HERO */
-    .confirm-hero {
-      padding: 72px 24px 64px;
-      max-width: 760px;
+    /* ─── CONFIRM SECTION ─── */
+    .confirm {
+      padding: 80px 80px 72px;
+      max-width: 1100px;
       margin: 0 auto;
-      text-align: center;
-    }
-    .success-icon {
-      display: inline-flex;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
       align-items: center;
-      justify-content: center;
-      width: 72px;
-      height: 72px;
-      background: rgba(200,240,0,0.15);
-      border: 2px solid rgba(200,240,0,0.4);
+      min-height: calc(100vh - 64px);
+    }
+
+    .confirm-left {}
+
+    /* Animowany tick */
+    .tick-wrap {
+      width: 64px; height: 64px;
       border-radius: 50%;
-      font-size: 32px;
-      margin-bottom: 32px;
-      animation: pop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
+      background: rgba(200,240,0,0.12);
+      border: 2px solid rgba(200,240,0,0.3);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 26px;
+      margin-bottom: 40px;
+      animation: pop 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
     }
     @keyframes pop {
-      from { transform: scale(0.5); opacity: 0; }
+      from { transform: scale(0.3); opacity: 0; }
       to { transform: scale(1); opacity: 1; }
     }
-    .confirm-hero h1 {
-      font-size: clamp(36px, 6vw, 68px);
-      font-weight: 900;
-      letter-spacing: -0.03em;
-      line-height: 1.05;
-      margin-bottom: 24px;
-    }
-    .confirm-hero h1 em {
-      font-style: normal;
-      color: var(--lime);
-    }
-    .confirm-hero p {
-      font-size: clamp(16px, 2.2vw, 20px);
-      color: var(--gray-light);
-      max-width: 520px;
-      margin: 0 auto 40px;
-      line-height: 1.6;
-    }
-    .confirm-hero p strong { color: var(--white); font-weight: 600; }
 
-    /* STEPS */
-    .steps-box {
-      background: var(--dark-3);
-      border: 1px solid rgba(255,255,255,0.08);
-      border-radius: 20px;
-      padding: 32px;
-      max-width: 520px;
-      margin: 0 auto;
-      text-align: left;
-    }
-    .steps-title {
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--gray);
-      margin-bottom: 20px;
-    }
-    .step-item {
-      display: flex;
-      gap: 16px;
-      align-items: flex-start;
-      padding-bottom: 20px;
-      margin-bottom: 20px;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
-    }
-    .step-item:last-child { border-bottom: none; padding-bottom: 0; margin-bottom: 0; }
-    .step-num {
-      width: 32px;
-      height: 32px;
-      min-width: 32px;
-      border-radius: 50%;
-      background: rgba(200,240,0,0.15);
-      border: 1px solid rgba(200,240,0,0.3);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      font-weight: 800;
-      color: var(--lime);
-      margin-top: 2px;
-    }
-    .step-text h4 {
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--white);
-      margin-bottom: 4px;
-    }
-    .step-text p {
-      font-size: 14px;
-      color: var(--gray);
-      line-height: 1.5;
-    }
-
-    /* DIVIDER */
-    .divider {
-      border: none;
-      border-top: 1px solid rgba(255,255,255,0.07);
-      max-width: 860px;
-      margin: 0 auto;
-    }
-
-    /* UPSELL */
-    .upsell {
-      padding: 80px 24px;
-      max-width: 860px;
-      margin: 0 auto;
-    }
-    .upsell-label {
+    .confirm-tag {
       font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--lime);
-      margin-bottom: 16px;
-      text-align: center;
-    }
-    .upsell h2 {
-      font-size: clamp(28px, 4.5vw, 52px);
-      font-weight: 900;
-      letter-spacing: -0.025em;
-      line-height: 1.1;
       margin-bottom: 20px;
-      text-align: center;
     }
-    .upsell h2 em {
-      font-style: normal;
-      color: var(--lime);
-    }
-    .upsell-sub {
-      font-size: 18px;
-      color: var(--gray-light);
-      text-align: center;
-      max-width: 580px;
-      margin: 0 auto 48px;
-      line-height: 1.65;
-    }
-    .upsell-sub strong { color: var(--white); font-weight: 600; }
 
-    /* COURSE CARD */
-    .course-card {
-      background: var(--dark-3);
-      border: 1px solid rgba(200,240,0,0.2);
-      border-radius: 24px;
-      padding: 48px;
+    .confirm-h1 {
+      font-size: clamp(44px, 5vw, 80px);
+      font-weight: 900;
+      letter-spacing: -0.04em;
+      line-height: 0.95;
+      margin-bottom: 28px;
+    }
+    .confirm-h1 .lime { color: var(--lime); }
+    .confirm-h1 .outline {
+      -webkit-text-stroke: 2px var(--white);
+      color: transparent;
+    }
+
+    .confirm-sub {
+      font-size: 18px;
+      color: var(--gray-2);
+      line-height: 1.65;
+      margin-bottom: 48px;
+    }
+    .confirm-sub strong { color: var(--white); }
+
+    /* Steps */
+    .steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+    .step {
+      display: flex;
+      gap: 20px;
+      padding: 24px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      align-items: flex-start;
+    }
+    .step:first-child { border-top: 1px solid rgba(255,255,255,0.07); }
+    .step-bubble {
+      width: 36px; height: 36px;
+      min-width: 36px;
+      border-radius: 50%;
+      background: rgba(200,240,0,0.12);
+      border: 1.5px solid rgba(200,240,0,0.25);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--lime);
+      flex-shrink: 0;
+    }
+    .step-body h4 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 4px;
+    }
+    .step-body p {
+      font-size: 14px;
+      color: var(--gray);
+      line-height: 1.55;
+    }
+
+    /* Confirm right — ilustracja / mockup */
+    .confirm-right {
       position: relative;
+    }
+    .email-mockup {
+      background: var(--black-3);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 24px;
       overflow: hidden;
     }
-    .course-card::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 3px;
-      background: linear-gradient(90deg, var(--lime), transparent);
+    .email-header {
+      background: var(--black-4);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
     }
-    .course-grid {
+    .email-dots {
+      display: flex;
+      gap: 6px;
+    }
+    .email-dots span {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.15);
+    }
+    .email-subject {
+      font-size: 13px;
+      color: var(--gray);
+    }
+    .email-subject strong { color: var(--white); }
+    .email-body {
+      padding: 32px 28px;
+    }
+    .email-from {
+      font-size: 12px;
+      color: var(--gray);
+      margin-bottom: 20px;
+    }
+    .email-from strong { color: var(--lime); }
+    .email-h {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 12px;
+      line-height: 1.25;
+    }
+    .email-text {
+      font-size: 14px;
+      color: var(--gray-2);
+      line-height: 1.65;
+      margin-bottom: 24px;
+    }
+    .email-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--lime);
+      color: var(--black);
+      font-size: 14px;
+      font-weight: 800;
+      padding: 14px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      margin-bottom: 20px;
+    }
+    .email-ps {
+      font-size: 12px;
+      color: #555;
+      line-height: 1.55;
+    }
+
+    /* Floating badge */
+    .float-badge {
+      position: absolute;
+      top: -20px;
+      right: -20px;
+      background: var(--lime);
+      color: var(--black);
+      font-size: 13px;
+      font-weight: 800;
+      padding: 12px 18px;
+      border-radius: 100px;
+      box-shadow: 0 8px 32px rgba(200,240,0,0.3);
+      animation: float 3s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    /* ─── DIVIDER ─── */
+    .section-divider {
+      border: none;
+      border-top: 1px solid rgba(255,255,255,0.07);
+    }
+
+    /* ─── UPSELL ─── */
+    .upsell {
+      background: var(--white);
+      color: var(--black);
+      padding: 100px 80px;
+    }
+    .upsell-top {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+    .upsell-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #F0F0EE;
+      border: 1px solid #E0E0DE;
+      color: #5a6e00;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 8px 16px;
+      border-radius: 100px;
+      margin-bottom: 28px;
+    }
+    .upsell h2 {
+      font-size: clamp(36px, 4.5vw, 68px);
+      font-weight: 900;
+      letter-spacing: -0.035em;
+      line-height: 1.0;
+      margin-bottom: 20px;
+    }
+    .upsell h2 .accent { color: #5a6e00; }
+    .upsell-sub {
+      font-size: 19px;
+      color: #555;
+      max-width: 620px;
+      margin: 0 auto;
+      line-height: 1.65;
+    }
+    .upsell-sub strong { color: var(--black); }
+
+    /* Course card */
+    .course-card {
+      background: var(--black);
+      border-radius: 28px;
+      overflow: hidden;
+    }
+    .course-inner {
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 48px;
-      align-items: start;
+      grid-template-columns: 1fr 420px;
+    }
+    .course-left {
+      padding: 56px 56px;
+      color: var(--white);
+    }
+    .course-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 24px;
     }
     .course-left h3 {
-      font-size: 28px;
+      font-size: clamp(28px, 3vw, 44px);
       font-weight: 900;
-      letter-spacing: -0.02em;
-      margin-bottom: 16px;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 20px;
     }
     .course-left h3 span { color: var(--lime); }
-    .course-left .course-desc {
+    .course-desc {
       font-size: 16px;
-      color: var(--gray-light);
+      color: var(--gray-2);
       line-height: 1.65;
-      margin-bottom: 32px;
+      margin-bottom: 36px;
     }
-    .course-left .course-desc strong { color: var(--white); font-weight: 600; }
+    .course-desc strong { color: var(--white); }
 
-    .modules-list {
+    .course-features {
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 10px;
-      margin-bottom: 32px;
-    }
-    .modules-list li {
-      display: flex;
       gap: 12px;
+      margin-bottom: 40px;
+    }
+    .course-feat {
+      display: flex;
       align-items: flex-start;
+      gap: 12px;
       font-size: 15px;
-      color: var(--gray-light);
+      color: var(--gray-2);
       line-height: 1.4;
     }
-    .modules-list li .dot {
-      width: 20px;
-      height: 20px;
+    .course-feat .c-check {
+      width: 20px; height: 20px;
       min-width: 20px;
+      background: rgba(200,240,0,0.12);
       border-radius: 6px;
-      background: rgba(200,240,0,0.15);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      display: flex; align-items: center; justify-content: center;
       color: var(--lime);
-      font-size: 11px;
-      font-weight: 700;
+      font-size: 10px;
+      font-weight: 800;
       margin-top: 2px;
     }
 
     .btn-course {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
       background: var(--lime);
-      color: var(--dark);
-      font-size: 17px;
+      color: var(--black);
+      font-size: 16px;
       font-weight: 800;
       font-family: inherit;
-      padding: 18px 32px;
-      border: none;
+      padding: 18px 28px;
       border-radius: 12px;
-      cursor: pointer;
       text-decoration: none;
-      letter-spacing: -0.01em;
-      transition: transform 0.15s, background 0.15s;
+      transition: opacity 0.15s, transform 0.15s;
     }
-    .btn-course:hover { background: var(--lime-dark); transform: translateY(-2px); }
+    .btn-course:hover { opacity: 0.9; transform: translateY(-2px); }
 
+    /* Course right stats */
     .course-right {
+      background: var(--black-3);
+      border-left: 1px solid rgba(255,255,255,0.07);
+      padding: 56px 40px;
       display: flex;
       flex-direction: column;
-      gap: 16px;
+      gap: 4px;
     }
-    .stat-card {
-      background: var(--dark-4);
-      border: 1px solid rgba(255,255,255,0.07);
+    .c-stat {
+      background: var(--black-4);
       border-radius: 16px;
-      padding: 20px 24px;
+      padding: 24px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
     }
-    .stat-num {
-      font-size: 36px;
+    .c-stat-num {
+      font-size: 48px;
       font-weight: 900;
+      letter-spacing: -0.05em;
       color: var(--lime);
-      letter-spacing: -0.03em;
-      margin-bottom: 4px;
+      line-height: 1;
+      margin-bottom: 6px;
     }
-    .stat-label {
-      font-size: 14px;
+    .c-stat-label {
+      font-size: 13px;
       color: var(--gray);
+      line-height: 1.35;
     }
-    .bonus-tag {
-      display: inline-flex;
+    .c-bonus {
+      background: rgba(200,240,0,0.08);
+      border: 1px solid rgba(200,240,0,0.2);
+      border-radius: 12px;
+      padding: 16px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--lime);
+      text-align: center;
+    }
+
+    /* ─── CLOSING ─── */
+    .closing {
+      background: var(--black);
+      padding: 100px 80px;
+    }
+    .closing-inner {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .closing-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
       align-items: center;
-      gap: 6px;
-      background: rgba(200,240,0,0.1);
-      border: 1px solid rgba(200,240,0,0.25);
-      border-radius: 8px;
-      padding: 8px 12px;
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--lime);
-      width: 100%;
     }
 
-    /* WHAT'S NEXT */
-    .whats-next {
-      padding: 80px 24px;
-      background: var(--dark-2);
-      border-top: 1px solid rgba(255,255,255,0.07);
+    /* Photo placeholder closing */
+    .closing-photo {
+      background: var(--black-3);
+      border-radius: 24px;
+      min-height: 460px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,0.07);
     }
-    .whats-next-inner {
-      max-width: 760px;
-      margin: 0 auto;
-      text-align: center;
+    .closing-photo::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 50% 50%, rgba(200,240,0,0.05) 0%, transparent 70%);
     }
-    .whats-next h2 {
-      font-size: clamp(26px, 4vw, 44px);
-      font-weight: 900;
-      letter-spacing: -0.025em;
-      margin-bottom: 16px;
-    }
-    .whats-next h2 em { font-style: normal; color: var(--lime); }
-    .whats-next > .whats-next-inner > p {
-      font-size: 17px;
-      color: var(--gray-light);
-      max-width: 520px;
-      margin: 0 auto 40px;
-      line-height: 1.65;
-    }
-    .quote-box {
-      background: var(--dark-3);
-      border-left: 3px solid var(--lime);
-      border-radius: 0 16px 16px 0;
-      padding: 28px 32px;
-      text-align: left;
-      max-width: 600px;
-      margin: 0 auto;
-    }
-    .quote-box p {
-      font-size: 18px;
-      font-weight: 600;
-      color: var(--white);
-      line-height: 1.55;
-      font-style: italic;
-    }
-    .quote-box .quote-author {
-      font-size: 13px;
-      color: var(--lime);
+    .closing-photo-icon { font-size: 48px; opacity: 0.15; z-index: 1; }
+    .closing-photo-text {
+      font-size: 12px;
       font-weight: 700;
-      font-style: normal;
-      margin-top: 16px;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #333;
+      z-index: 1;
     }
 
-    /* FOOTER */
-    .footer {
-      padding: 32px 24px;
-      text-align: center;
+    /* Quote */
+    .closing-right {}
+    .big-quote {
+      font-size: 72px;
+      line-height: 1;
+      color: var(--lime);
+      font-weight: 900;
+      margin-bottom: -16px;
+    }
+    .closing-quote {
+      font-size: clamp(22px, 2.8vw, 32px);
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.35;
+      font-style: italic;
+      letter-spacing: -0.02em;
+      margin-bottom: 32px;
+    }
+    .closing-author-line {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .c-author-dot {
+      width: 40px; height: 2px;
+      background: var(--lime);
+    }
+    .c-author-text {}
+    .c-author-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .c-author-role {
+      font-size: 13px;
+      color: var(--lime);
+      font-weight: 600;
+    }
+
+    .closing-next {
+      margin-top: 48px;
+      padding-top: 48px;
       border-top: 1px solid rgba(255,255,255,0.07);
     }
-    .footer p {
+    .closing-next h3 {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      color: var(--white);
+    }
+    .next-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .next-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 20px;
+      background: var(--black-3);
+      border: 1px solid rgba(255,255,255,0.07);
+      border-radius: 12px;
+      text-decoration: none;
+      color: var(--white);
+      font-size: 15px;
+      font-weight: 600;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .next-link:hover {
+      border-color: rgba(200,240,0,0.3);
+      background: var(--black-4);
+    }
+    .next-link .nl-arrow {
+      color: var(--lime);
+      font-size: 18px;
+    }
+    .next-link .nl-sub {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--gray);
+      margin-top: 2px;
+    }
+
+    /* ─── FOOTER ─── */
+    .footer {
+      background: var(--black-2);
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding: 32px 80px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .footer-logo {
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--white);
+      text-decoration: none;
+    }
+    .footer-logo span { color: var(--lime); }
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+    .footer-links a {
       font-size: 13px;
       color: #555;
-      line-height: 1.6;
+      text-decoration: none;
+      transition: color 0.15s;
     }
-    .footer a { color: #888; text-decoration: none; }
-    .footer a:hover { color: var(--lime); }
+    .footer-links a:hover { color: var(--lime); }
+    .footer-copy { font-size: 13px; color: #444; }
 
-    /* RESPONSIVE */
-    @media (max-width: 700px) {
-      .course-card { padding: 28px 20px; }
-      .course-grid { grid-template-columns: 1fr; gap: 32px; }
-      .course-right { flex-direction: row; flex-wrap: wrap; }
-      .stat-card { flex: 1; min-width: 140px; }
-      .upsell { padding: 64px 20px; }
-      .confirm-hero { padding: 56px 20px 48px; }
-      .quote-box { padding: 24px 20px; }
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1024px) {
+      .confirm {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        padding: 60px 40px;
+        gap: 48px;
+      }
+      .course-inner { grid-template-columns: 1fr; }
+      .course-right { border-left: none; border-top: 1px solid rgba(255,255,255,0.07); flex-direction: row; flex-wrap: wrap; padding: 32px 40px; }
+      .c-stat { min-width: 140px; }
+      .closing-grid { grid-template-columns: 1fr; gap: 48px; }
+      .closing-photo { min-height: 300px; }
+      .upsell { padding: 72px 40px; }
+      .closing { padding: 72px 40px; }
+      .footer { flex-direction: column; gap: 20px; text-align: center; padding: 28px 40px; }
+    }
+
+    @media (max-width: 640px) {
+      .nav { padding: 0 20px; }
+      .confirm { padding: 48px 20px; }
+      .upsell { padding: 60px 20px; }
+      .closing { padding: 60px 20px; }
+      .course-left { padding: 36px 24px; }
+      .course-right { padding: 24px; }
+      .footer { padding: 24px 20px; }
+      .footer-links { flex-wrap: wrap; justify-content: center; gap: 16px; }
     }
   </style>
 </head>
@@ -408,139 +617,222 @@
     </a>
   </nav>
 
-  <main>
-
-    <!-- CONFIRM HERO -->
-    <section class="confirm-hero">
-      <div class="success-icon">✓</div>
-      <h1>Super. Lekcja leci<br />na <em>Twój e-mail.</em></h1>
-      <p>
-        Za chwilę dostaniesz wiadomość z linkiem do darmowej lekcji <strong>Rolka Bez Wstydu</strong>, checklisty montażu i plików do ćwiczenia.
+  <!-- ═══ CONFIRM ═══ -->
+  <section class="confirm">
+    <div class="confirm-left">
+      <div class="tick-wrap">✓</div>
+      <p class="confirm-tag">Gotowe · Sprawdź skrzynkę</p>
+      <h1 class="confirm-h1">
+        Super.<br />
+        Lekcja<br />
+        <span class="lime">leci</span> na<br />
+        <span class="outline">Twój mail.</span>
+      </h1>
+      <p class="confirm-sub">
+        Za chwilę dostaniesz e-mail z linkiem do darmowej lekcji <strong>Rolka Bez Wstydu</strong>, checklisty montażu i plików do ćwiczenia. Jeśli nie widzisz — sprawdź folder spam.
       </p>
 
-      <div class="steps-box">
-        <p class="steps-title">Co teraz?</p>
-        <div class="step-item">
-          <div class="step-num">1</div>
-          <div class="step-text">
+      <div class="steps">
+        <div class="step">
+          <div class="step-bubble">1</div>
+          <div class="step-body">
             <h4>Sprawdź skrzynkę</h4>
             <p>E-mail z linkiem do lekcji powinien dotrzeć w ciągu kilku minut. Zajrzyj też do folderu spam — na wszelki wypadek.</p>
           </div>
         </div>
-        <div class="step-item">
-          <div class="step-num">2</div>
-          <div class="step-text">
+        <div class="step">
+          <div class="step-bubble">2</div>
+          <div class="step-body">
             <h4>Otwórz CapCut</h4>
-            <p>Serio. Oglądam lekcję razem z otwartym programem i działasz. Samo oglądanie tutoriali nie poprawi Ci montażu.</p>
+            <p>Serio. Oglądaj lekcję z otwartym programem i działaj. Samo oglądanie tutoriali nie poprawi Ci montażu. Brutalne, ale prawdziwe.</p>
           </div>
         </div>
-        <div class="step-item">
-          <div class="step-num">3</div>
-          <div class="step-text">
-            <h4>Zmontuj pierwszą rolkę</h4>
-            <p>Krok po kroku, tak jak w lekcji. I wrzuć. Nie czekaj na idealny moment.</p>
+        <div class="step">
+          <div class="step-bubble">3</div>
+          <div class="step-body">
+            <h4>Zmontuj i wrzuć</h4>
+            <p>Krok po kroku, tak jak w lekcji. I opublikuj. Nie czekaj na idealny moment — on nie przyjdzie przed pierwszą rolką.</p>
           </div>
         </div>
       </div>
-    </section>
+    </div>
 
-    <hr class="divider" />
+    <!-- E-mail mockup -->
+    <div class="confirm-right">
+      <div class="float-badge">✈ Lekcja w drodze</div>
+      <div class="email-mockup">
+        <div class="email-header">
+          <div class="email-dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="email-subject">
+            Od: <strong>Daniel · Goodtoknowdesign</strong>
+          </div>
+        </div>
+        <div class="email-body">
+          <p class="email-from">
+            Temat: <strong>Twoja lekcja: Rolka Bez Wstydu 🎬</strong>
+          </p>
+          <h2 class="email-h">Cześć,<br />tu Daniel.</h2>
+          <p class="email-text">
+            Zgodnie z obietnicą przesyłam Ci darmową lekcję <strong style="color:#fff">Rolka Bez Wstydu</strong>, w której pokazuję jak zmontować prostą rolkę od zera w CapCut.<br /><br />
+            Obejrzyj ją najlepiej wtedy, kiedy możesz od razu otworzyć CapCut i działać razem ze mną.
+          </p>
+          <a href="#" class="email-btn">
+            ▶ Odbierz lekcję
+          </a>
+          <p class="email-ps">
+            P.S. Jeśli po tej lekcji poczujesz, że chcesz wejść głębiej — tutaj znajdziesz pełny kurs CapCut. 22 lekcje, ponad 5 godzin materiału i kompletny system montażu.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- UPSELL -->
-    <section class="upsell">
-      <p class="upsell-label">Zanim obejrzysz lekcję</p>
-      <h2>Chcesz pójść<br /><em>znacznie dalej?</em></h2>
+  <hr class="section-divider" />
+
+  <!-- ═══ UPSELL (białe tło) ═══ -->
+  <section class="upsell">
+    <div class="upsell-top">
+      <div class="upsell-tag">Zanim obejrzysz lekcję</div>
+      <h2>
+        Jeden workflow.<br />
+        Albo cały <span class="accent">system.</span>
+      </h2>
       <p class="upsell-sub">
-        Darmowa lekcja daje Ci <strong>jeden workflow</strong> na jedną rolkę.<br />
-        Pełny kurs CapCut daje Ci <strong>kompletny system montażu</strong> — od podstaw po efekty, których się nie wstydzisz używać.
+        Darmowa lekcja daje Ci <strong>jeden workflow na jedną rolkę</strong>. Pełny kurs CapCut daje Ci <strong>kompletny system montażu</strong> — od podstaw po efekty, których nie wstydzisz się używać.
       </p>
+    </div>
 
-      <div class="course-card">
-        <div class="course-grid">
-          <div class="course-left">
-            <h3>Indywidualny kurs<br /><span>CapCut</span></h3>
-            <p class="course-desc">
-              22 lekcje. Ponad 5 godzin materiału. Od importu i podstaw po speed ramping, AI, color grading, napisy w stylu Hormozi i gotowe portfolio.<br /><br />
-              Uczę nie tylko <strong>„jak kliknąć przycisk"</strong> — uczę <strong>myślenia montażowego</strong>. Bo to właśnie ono sprawia, że rolka wygląda profesjonalnie.
-            </p>
+    <div class="course-card">
+      <div class="course-inner">
+        <!-- Left -->
+        <div class="course-left">
+          <p class="course-label">Indywidualny kurs CapCut · Goodtoknowdesign</p>
+          <h3>
+            Pełny system<br />
+            montażu <span>rolki.</span>
+          </h3>
+          <p class="course-desc">
+            22 lekcje. Ponad 5 godzin materiału. Od podstaw po <strong>speed ramping, AI, color grading, napisy w stylu Hormozi</strong> i gotowe portfolio.<br /><br />
+            Nie uczę tylko „jak kliknąć przycisk". Uczę <strong>myślenia montażowego</strong>.
+          </p>
 
-            <ul class="modules-list">
-              <li>
-                <span class="dot">✓</span>
-                <span>Cały workflow montażu od zera do gotowej rolki</span>
-              </li>
-              <li>
-                <span class="dot">✓</span>
-                <span>Napisy w stylu Hormozi i kinetic typography</span>
-              </li>
-              <li>
-                <span class="dot">✓</span>
-                <span>Speed ramping, motion tracking, keyframe'y</span>
-              </li>
-              <li>
-                <span class="dot">✓</span>
-                <span>Color grading i LUT-y — spójny look rolki</span>
-              </li>
-              <li>
-                <span class="dot">✓</span>
-                <span>AI w CapCut — jak używać mądrze</span>
-              </li>
-              <li>
-                <span class="dot">✓</span>
-                <span>Dożywotni dostęp + aktualizacje</span>
-              </li>
-            </ul>
+          <ul class="course-features">
+            <li class="course-feat">
+              <span class="c-check">✓</span>
+              <span>Pełny workflow od importu do eksportu gotowej rolki</span>
+            </li>
+            <li class="course-feat">
+              <span class="c-check">✓</span>
+              <span>Napisy w stylu Hormozi i kinetic typography</span>
+            </li>
+            <li class="course-feat">
+              <span class="c-check">✓</span>
+              <span>Speed ramping, keyframe'y, motion tracking</span>
+            </li>
+            <li class="course-feat">
+              <span class="c-check">✓</span>
+              <span>Color grading i LUT-y — spójny look każdej rolki</span>
+            </li>
+            <li class="course-feat">
+              <span class="c-check">✓</span>
+              <span>AI w CapCut — jak używać mądrze, nie na oślep</span>
+            </li>
+            <li class="course-feat">
+              <span class="c-check">✓</span>
+              <span>Dożywotni dostęp + aktualizacje kursie</span>
+            </li>
+          </ul>
 
-            <a href="https://kursy.goodtoknowdesign.com/produkt/indywidualny-kurs-capcut/" class="btn-course">
-              Zobacz pełny kurs CapCut →
-            </a>
+          <a href="https://kursy.goodtoknowdesign.com/produkt/indywidualny-kurs-capcut/" class="btn-course">
+            Zobacz pełny kurs CapCut →
+          </a>
+        </div>
+
+        <!-- Right stats -->
+        <div class="course-right">
+          <div class="c-stat">
+            <div class="c-stat-num">22</div>
+            <div class="c-stat-label">lekcje<br />krok po kroku</div>
           </div>
-
-          <div class="course-right">
-            <div class="stat-card">
-              <div class="stat-num">22</div>
-              <div class="stat-label">lekcje krok po kroku</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-num">5h+</div>
-              <div class="stat-label">materiału video</div>
-            </div>
-            <div class="stat-card">
-              <div class="stat-num">∞</div>
-              <div class="stat-label">dożywotni dostęp i aktualizacje</div>
-            </div>
-            <div class="bonus-tag">
-              🎁 Bonusy dla zapisanych — sprawdź stronę kursu
-            </div>
+          <div class="c-stat">
+            <div class="c-stat-num">5h+</div>
+            <div class="c-stat-label">materiału<br />video</div>
+          </div>
+          <div class="c-stat">
+            <div class="c-stat-num">∞</div>
+            <div class="c-stat-label">dożywotni dostęp<br />i aktualizacje</div>
+          </div>
+          <div class="c-bonus">
+            🎁 Bonusy, wsparcie i więcej — sprawdź stronę kursu
           </div>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- WHAT'S NEXT -->
-    <section class="whats-next">
-      <div class="whats-next-inner">
-        <h2>Nie musisz montować <em>idealnie.</em><br />Musisz zacząć montować <em>świadomie.</em></h2>
-        <p>
-          Ideał nie przyjdzie przed publikacją. Przyjdzie po kolejnych projektach. Ale jest ogromna różnica między „robię cokolwiek" a „montuję świadomie".
-        </p>
+  <!-- ═══ CLOSING (czarne) ═══ -->
+  <section class="closing">
+    <div class="closing-inner">
+      <div class="closing-grid">
 
-        <div class="quote-box">
-          <p>„Darmowa lekcja daje Ci pierwszy workflow. Pełny kurs daje Ci cały system. Które rolki wolisz montować za rok — te przypadkowe, czy te świadome?"</p>
-          <p class="quote-author">— Daniel Matusiak, Goodtoknowdesign</p>
+        <!-- Photo placeholder -->
+        <div class="closing-photo">
+          <span class="closing-photo-icon">🎬</span>
+          <span class="closing-photo-text">Zdjęcie Daniela<br />lub ekran z montażem</span>
         </div>
-      </div>
-    </section>
 
-  </main>
+        <!-- Quote -->
+        <div class="closing-right">
+          <div class="big-quote">"</div>
+          <p class="closing-quote">
+            Nie musisz montować idealnie. Musisz zacząć montować świadomie.
+          </p>
+          <div class="closing-author-line">
+            <div class="c-author-dot"></div>
+            <div class="c-author-text">
+              <div class="c-author-name">Daniel Matusiak</div>
+              <div class="c-author-role">Goodtoknowdesign.com</div>
+            </div>
+          </div>
+
+          <div class="closing-next">
+            <h3>Co dalej?</h3>
+            <div class="next-links">
+              <a href="https://kursy.goodtoknowdesign.com/produkt/indywidualny-kurs-capcut/" class="next-link">
+                <div>
+                  <div>Pełny kurs CapCut</div>
+                  <div class="nl-sub">22 lekcje · system montażu od A do Z</div>
+                </div>
+                <span class="nl-arrow">→</span>
+              </a>
+              <a href="https://kursy.goodtoknowdesign.com" class="next-link">
+                <div>
+                  <div>Goodtoknowdesign</div>
+                  <div class="nl-sub">Więcej kursów i materiałów</div>
+                </div>
+                <span class="nl-arrow">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
 
   <!-- FOOTER -->
   <footer class="footer">
-    <p>
-      © 2025 Goodtoknowdesign — Daniel Matusiak ·
-      <a href="#">Polityka prywatności</a> ·
-      <a href="#">Regulamin</a>
-    </p>
+    <a href="https://kursy.goodtoknowdesign.com" class="footer-logo">
+      goodtoknow<span>design</span>
+    </a>
+    <ul class="footer-links">
+      <li><a href="#">Polityka prywatności</a></li>
+      <li><a href="#">Regulamin</a></li>
+      <li><a href="https://kursy.goodtoknowdesign.com/produkt/indywidualny-kurs-capcut/">Pełny kurs CapCut</a></li>
+    </ul>
+    <p class="footer-copy">© 2025 Daniel Matusiak</p>
   </footer>
 
 </body>
